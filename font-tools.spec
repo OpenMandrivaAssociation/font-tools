@@ -9,6 +9,7 @@ Group:		System/Configuration/Other
 Url: 		https://www.mandriva.com
 Source0:	%{name}-%{version}.tar.bz2
 Source1:	http://download.sourceforge.net/ttf2pt1/ttf2pt1-%{ttf2pt1ver}.tgz
+BuildRequires:	make
 BuildRequires:	freetype-devel
 Requires:	t1utils
 Requires:	ttmkfdir
